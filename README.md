@@ -1,0 +1,3 @@
+Batallas Galácticas: Juego de Aventura en la Terminal Batallas Galácticas es un juego de consola desarrollado en Python donde asumes el papel de un valiente aventurero espacial. Tu misión es enfrentarte a diversos enemigos, como Aliens, Robots y Monstruos, mientras exploras el espacio. El juego combina estrategia, combate por turnos y la emoción de la exploración intergaláctica.
+
+¿Cómo funciona? El juego se desarrolla en una serie de encuentros con enemigos. En cada encuentro, puedes elegir entre atacar o huir. Si decides atacar, tanto tú como el enemigo intercambiarán golpes hasta que uno de los dos sea derrotado. Si logras vencer a todos los enemigos, ¡ganarás la partida! Pero ten cuidado, si tu salud llega a cero, perderás el juego.
